@@ -21,7 +21,7 @@ export const profile = {
   greeting: 'Hello, thank you for visiting',
   availability: 'Open to meaningful engineering opportunities & collaborations',
   heroSummary:
-    'I build dependable Java & Spring Boot backend systems that stay calm under pressure — turning complex KYC, wallet, and transaction workflows into clear, well-structured APIs people can genuinely rely on.',
+    "I build the part of an app you don't see but always rely on. For 3+ years, I've been creating fast, reliable APIs with Java and Spring Boot, backed by PostgreSQL and MySQL. I also know how to work effectively with AI tools like Claude, using them to code faster, test better, and improve code quality. I like turning complex problems into simple, clean solutions.",
   aboutStory: [
     'With 3+ years of hands-on backend engineering experience, I genuinely enjoy the quiet craft behind reliable software: clean domain boundaries, thoughtful database design, predictable error handling, and deployments teams can trust.',
     'At Aptiway Technologies, I have been privileged to shape production services for HuriMoney-Wakati and CNAM-Mobis — working across PostgreSQL, MySQL, role-based access rules, internationalization, third-party integrations, Docker, AWS, and Jenkins CI/CD.',
